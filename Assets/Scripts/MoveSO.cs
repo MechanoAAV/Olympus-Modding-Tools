@@ -142,5 +142,5 @@ public enum MoveCategory
 }
 public enum MoveTarget
 {
-    Foe, Self
+    Foe, Self, Front, Base, All, ChooseBase, ChooseFront
 }

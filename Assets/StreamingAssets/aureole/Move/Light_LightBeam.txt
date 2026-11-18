@@ -76,7 +76,7 @@
   "Effects": null,
   "Secondaries": [
     {
-      "EffectsData": {
+      "secDataEffect": {
         "Effects": {
           "CanBoost": true,
           "Boosts": [
@@ -99,9 +99,9 @@
         "name": "SecEffectSO_Acc",
         "hideFlags": 0
       },
-      "Chance": 100,
-      "CanTriggerOnAssist": true,
-      "Target": 1
+      "secDataChance": 100,
+      "secDataTarget": 1,
+      "secDataAssist": true
     }
   ],
   "Accuracy": 100,

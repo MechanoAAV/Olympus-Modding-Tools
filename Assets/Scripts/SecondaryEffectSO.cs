@@ -1,3 +1,4 @@
+using Newtonsoft.Json;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "SecEffectSO_", menuName = "Oly/Move/SecondaryEffect")]
@@ -10,12 +11,12 @@ public class SecondaryEffectSO : ScriptableObject
 [System.Serializable]
 public class SecondaryEffect
 {
+    [JsonProperty("secDataEffect")]
     [SerializeField] SecondaryEffectSO _effectData;
+    [JsonProperty("secDataChance")]
     [Range(0,100)][SerializeField] int chance;
+    [JsonProperty("secDataTarget")]
     [SerializeField] MoveTarget target;
+    [JsonProperty("secDataAssist")]
     [SerializeField] bool _canTriggerOnAssist;
-    public SecondaryEffectSO EffectsData => _effectData;
-    public int Chance { get { return chance; } }
-    public bool CanTriggerOnAssist { get { return _canTriggerOnAssist; } }
-    public MoveTarget Target { get { return target; } }
 }
