@@ -33,6 +33,9 @@ public class StatusconditionSO : ModAsset
     public bool PreventSwitching;
     public bool FlinchOnAttack;
     public bool HealBeforeMove;
+    public bool HealNonVolatiles;
+    public bool BlocksNonVolatiles;
+    public bool HealVolatiles;
     public bool RandomizeMove;
     [Range(0, 100)] public float Recoil;
     public bool OverrideChosenMove;
