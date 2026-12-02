@@ -23,6 +23,7 @@ public class StatusconditionSO : ModAsset
     [Space(20)]
     public bool PreventMovement;
     public bool Stackable;
+    public bool Passable;
     public bool Alternate;
     [Range(0, 100)] public float PreventMoveChance;
     [Space(20)]

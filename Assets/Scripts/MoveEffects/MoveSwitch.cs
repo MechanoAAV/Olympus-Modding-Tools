@@ -6,4 +6,5 @@ public class MoveSwitch : MoveEffectBase
 {
     public bool self = true;
     public bool random;
+    public bool passStats;
 }
