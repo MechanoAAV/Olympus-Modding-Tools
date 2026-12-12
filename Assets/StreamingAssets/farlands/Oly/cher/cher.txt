@@ -1,0 +1,135 @@
+{
+  "Index": 0,
+  "Name": {
+    "TableReference": "OlyNames",
+    "Key": "Cher",
+    "LocalizData": [
+      {
+        "Locale": "en",
+        "Value": "Cher"
+      },
+      {
+        "Locale": "es",
+        "Value": "Cher"
+      }
+    ]
+  },
+  "Descr": {
+    "TableReference": "OlyNames",
+    "Key": "JimDescr",
+    "LocalizData": [
+      {
+        "Locale": "en",
+        "Value": "Laid back farmer from across the galaxy."
+      },
+      {
+        "Locale": "es",
+        "Value": "Laid back farmer from across the galaxy."
+      }
+    ]
+  },
+  "GroupsRef": [
+    "neutral"
+  ],
+  "Groups": [
+    {
+      "TypeName": "neutral"
+    }
+  ],
+  "AbilitiesRef": [
+    "Generic"
+  ],
+  "Abilities": [
+    {
+      "AbilityName": "Generic"
+    }
+  ],
+  "WeightClass": 0,
+  "Portrait": {
+    "SpriteName": "jim_icon"
+  },
+  "Size": 1.0,
+  "MaxHP": 95,
+  "Attack": 15,
+  "BlessPower": 30,
+  "Defense": 25,
+  "BlessRes": 40,
+  "Speed": 16,
+  "AssistMovesRef": [
+    "Saw"
+  ],
+  "AssistMoves": [
+    {
+      "MoveName": "Saw"
+    }
+  ],
+  "LearnableMovesRef": [
+    "Tackle",
+    "Saw",
+    "PeaceMind",
+    "SolarPower",
+    "sharpen",
+    "disrupt",
+    "hitrun",
+    "stab"
+  ],
+  "LearnableMoves": [
+    {
+      "MoveName": "Tackle"
+    },
+    {
+      "MoveName": "Saw"
+    },
+    {
+      "MoveName": "PeaceMind"
+    },
+    {
+      "MoveName": "SolarPower"
+    },
+    {
+      "MoveName": "sharpen"
+    },
+    {
+      "MoveName": "disrupt"
+    },
+    {
+      "MoveName": "hitrun"
+    },
+    {
+      "MoveName": "stab"
+    }
+  ],
+  "Presets": [
+    {
+      "PresetName": "01",
+      "UnnaPresetName": "cher",
+      "UnnaPresetAbility": 0,
+      "UnnaPresetAssist": 0,
+      "UnnaPresetModifier": "regen10",
+      "UnnaPresetStats": [
+        4,
+        2,
+        0,
+        4,
+        0,
+        0
+      ],
+      "UnnaPresetMoves": [
+        "SolarPower",
+        "Saw",
+        "PeaceMind"
+      ]
+    }
+  ],
+  "ModName": "farlands",
+  "ModID": 3656797813,
+  "GetBST": 221,
+  "GetHP": 95,
+  "Getattack": 15,
+  "Getdefense": 25,
+  "GetBlessPower": 30,
+  "GetBlessRes": 40,
+  "Getspeed": 16,
+  "name": "Cher",
+  "hideFlags": 0
+}

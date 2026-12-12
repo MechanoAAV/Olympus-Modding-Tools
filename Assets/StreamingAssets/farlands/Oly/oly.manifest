@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.9f1
-CRC: 2501244316
+CRC: 1471412088
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 18b9eb03a3c7deda7781c160762cf61a
+    Hash: e97775ddd305957382a7cfa86e5e97a0
   TypeTreeHash:
     serializedVersion: 2
     Hash: fd74c78abbd96eb753b2593da414a9e4
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 233ca6617211212c85b3d4cfc7342938
+    Hash: 1beb526059da170e9bb1d62b9a606ea0
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -53,5 +53,6 @@ SerializeReferenceClassIdentifiers:
 Assets:
 - Assets/Farlands/Oly/proteus/proteus.prefab
 - Assets/Farlands/Oly/ciempeldanos/cienpeldanos.prefab
+- Assets/Farlands/Oly/cher/cher.prefab
 - Assets/Farlands/Oly/jim/jim.prefab
 Dependencies: []

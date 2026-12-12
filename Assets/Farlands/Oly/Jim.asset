@@ -45,10 +45,10 @@ MonoBehaviour:
   Portrait: {fileID: 21300000, guid: 2ba6a2d882bf5df4c9434368dbae9b7d, type: 3}
   Size: 1
   MaxHP: 95
-  Attack: 30
-  BlessPower: 10
-  Defense: 25
-  BlessRes: 40
+  Attack: 15
+  BlessPower: 35
+  Defense: 40
+  BlessRes: 25
   Speed: 16
   AssistMovesRef:
   - Saw
@@ -59,7 +59,15 @@ MonoBehaviour:
   - Saw
   - PeaceMind
   - SolarPower
+  - Sharpen
+  - disrupt
+  - hitrun
+  - stab
   LearnableMoves:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}

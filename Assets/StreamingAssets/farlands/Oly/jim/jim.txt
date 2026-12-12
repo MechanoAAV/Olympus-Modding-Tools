@@ -50,10 +50,10 @@
   },
   "Size": 1.0,
   "MaxHP": 95,
-  "Attack": 30,
-  "BlessPower": 10,
-  "Defense": 25,
-  "BlessRes": 40,
+  "Attack": 15,
+  "BlessPower": 35,
+  "Defense": 40,
+  "BlessRes": 25,
   "Speed": 16,
   "AssistMovesRef": [
     "Saw"
@@ -67,7 +67,11 @@
     "Tackle",
     "Saw",
     "PeaceMind",
-    "SolarPower"
+    "SolarPower",
+    "Sharpen",
+    "disrupt",
+    "hitrun",
+    "stab"
   ],
   "LearnableMoves": [
     {
@@ -81,6 +85,18 @@
     },
     {
       "MoveName": "SolarPower"
+    },
+    {
+      "MoveName": "Sharpen"
+    },
+    {
+      "MoveName": "disrupt"
+    },
+    {
+      "MoveName": "hitrun"
+    },
+    {
+      "MoveName": "stab"
     }
   ],
   "Presets": [
@@ -107,12 +123,12 @@
   ],
   "ModName": "farlands",
   "ModID": 3656797813,
-  "GetBST": 216,
+  "GetBST": 226,
   "GetHP": 95,
-  "Getattack": 30,
-  "Getdefense": 25,
-  "GetBlessPower": 10,
-  "GetBlessRes": 40,
+  "Getattack": 15,
+  "Getdefense": 40,
+  "GetBlessPower": 35,
+  "GetBlessRes": 25,
   "Getspeed": 16,
   "name": "Jim",
   "hideFlags": 0

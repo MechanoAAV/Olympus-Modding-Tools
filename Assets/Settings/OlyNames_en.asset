@@ -58,6 +58,10 @@ MonoBehaviour:
     m_Localized: Strange creature from outer space
     m_Metadata:
       m_Items: []
+  - m_Id: 87076129830068224
+    m_Localized: Cher
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
