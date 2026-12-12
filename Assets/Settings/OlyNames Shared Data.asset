@@ -39,6 +39,14 @@ MonoBehaviour:
     m_Key: RylethDescr
     m_Metadata:
       m_Items: []
+  - m_Id: 87060443451875328
+    m_Key: Cienpeldanos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87064491177533440
+    m_Key: Cienpel_descr
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

@@ -59,6 +59,9 @@ public class BattleAnimationEvents : MonoBehaviour
         _source.pitch = .8f;
         _source.Play();
     }
+    public void Damage()
+    {
+    }
     public void CryAttack()
     {
         if (!_source)

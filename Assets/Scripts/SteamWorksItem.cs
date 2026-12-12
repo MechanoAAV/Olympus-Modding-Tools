@@ -130,7 +130,7 @@ public class SteamWorksItem : ScriptableObject
         if (result.m_eResult == EResult.k_EResultOK)
         {
             var url = $"steam://url/CommunityFilePage/{result.m_nPublishedFileId}";
-            Debug.Log($"Update Item success! ({url})");
+            Debug.Log($"<color=blue>Update Item success! ({url})");
         }
         else
         {

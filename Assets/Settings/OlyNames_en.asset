@@ -42,6 +42,14 @@ MonoBehaviour:
     m_Localized: Ryleth
     m_Metadata:
       m_Items: []
+  - m_Id: 87060443451875328
+    m_Localized: Cienpeldanos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87064491177533440
+    m_Localized: Hostile worm from outer space
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

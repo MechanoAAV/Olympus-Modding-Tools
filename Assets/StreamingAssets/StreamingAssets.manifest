@@ -1,6 +1,6 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.9f1
-CRC: 983631358
+CRC: 3983116103
 HashAppended: 0
 AssetBundleManifest:
   AssetBundleInfos:
@@ -8,20 +8,17 @@ AssetBundleManifest:
       Name: unifiedraytracing
       Dependencies: {}
     Info_1:
-      Name: mymod/move/move
-      Dependencies: {}
-    Info_2:
       Name: aureole/move/move
       Dependencies: {}
-    Info_3:
+    Info_2:
       Name: farlands/stage/stage
       Dependencies: {}
-    Info_4:
+    Info_3:
       Name: farlands/oly/oly
       Dependencies: {}
-    Info_5:
+    Info_4:
       Name: aureole/oly/oly
       Dependencies: {}
-    Info_6:
+    Info_5:
       Name: flatworld/oly/oly
       Dependencies: {}

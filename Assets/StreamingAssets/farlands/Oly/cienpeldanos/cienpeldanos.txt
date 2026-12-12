@@ -1,0 +1,123 @@
+{
+  "Index": 1,
+  "Name": {
+    "TableReference": "OlyNames",
+    "Key": "Cienpeldanos",
+    "LocalizData": [
+      {
+        "Locale": "en",
+        "Value": "Cienpeldanos"
+      },
+      {
+        "Locale": "es",
+        "Value": "Cienpeldanos"
+      }
+    ]
+  },
+  "Descr": {
+    "TableReference": "OlyNames",
+    "Key": "Cienpel_descr",
+    "LocalizData": [
+      {
+        "Locale": "en",
+        "Value": "Hostile worm from outer space"
+      },
+      {
+        "Locale": "es",
+        "Value": "Ciempiés hostil del espacio"
+      }
+    ]
+  },
+  "GroupsRef": [
+    "neutral",
+    "soil"
+  ],
+  "Groups": [
+    {
+      "TypeName": "neutral"
+    },
+    {
+      "TypeName": "soil"
+    }
+  ],
+  "AbilitiesRef": [
+    "Generic"
+  ],
+  "Abilities": [
+    {
+      "AbilityName": "Generic"
+    }
+  ],
+  "WeightClass": 0,
+  "Portrait": {
+    "SpriteName": "jim_icon"
+  },
+  "Size": 1.0,
+  "MaxHP": 80,
+  "Attack": 38,
+  "BlessPower": 10,
+  "Defense": 43,
+  "BlessRes": 19,
+  "Speed": 27,
+  "AssistMovesRef": [
+    "Harden"
+  ],
+  "AssistMoves": [
+    {
+      "MoveName": "Harden"
+    }
+  ],
+  "LearnableMovesRef": [
+    "Crunch",
+    "Harden",
+    "Rock",
+    "Earthcrash"
+  ],
+  "LearnableMoves": [
+    {
+      "MoveName": "Crunch"
+    },
+    {
+      "MoveName": "Harden"
+    },
+    {
+      "MoveName": "Rock"
+    },
+    {
+      "MoveName": "Earthcrash"
+    }
+  ],
+  "Presets": [
+    {
+      "PresetName": "01",
+      "UnnaPresetName": "cienpeldanos",
+      "UnnaPresetAbility": 0,
+      "UnnaPresetAssist": 0,
+      "UnnaPresetModifier": "vital10",
+      "UnnaPresetStats": [
+        2,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      "UnnaPresetMoves": [
+        "Crunch",
+        "Rock",
+        "Harden"
+      ]
+    }
+  ],
+  "ModName": "farlands",
+  "ModID": 3656797813,
+  "GetBST": 217,
+  "GetHP": 80,
+  "Getattack": 38,
+  "Getdefense": 43,
+  "GetBlessPower": 10,
+  "GetBlessRes": 19,
+  "Getspeed": 27,
+  "name": "Cienpeldanos",
+  "hideFlags": 0
+}
