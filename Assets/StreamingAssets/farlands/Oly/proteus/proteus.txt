@@ -1,0 +1,139 @@
+{
+  "Index": 0,
+  "Name": {
+    "TableReference": "OlyNames",
+    "Key": "Proteus",
+    "LocalizData": [
+      {
+        "Locale": "en",
+        "Value": "Proteus"
+      },
+      {
+        "Locale": "es",
+        "Value": "Proteus"
+      }
+    ]
+  },
+  "Descr": {
+    "TableReference": "OlyNames",
+    "Key": "ProtesusDescr",
+    "LocalizData": [
+      {
+        "Locale": "en",
+        "Value": "Strange creature from outer space"
+      },
+      {
+        "Locale": "es",
+        "Value": "Strange creature from outer space"
+      }
+    ]
+  },
+  "GroupsRef": [
+    "mythical"
+  ],
+  "Groups": [
+    {
+      "TypeName": "mythical"
+    }
+  ],
+  "AbilitiesRef": [
+    "armor",
+    "sniper"
+  ],
+  "Abilities": [
+    {
+      "AbilityName": "armor"
+    },
+    {
+      "AbilityName": "sniper"
+    }
+  ],
+  "WeightClass": 0,
+  "Portrait": {
+    "SpriteName": "jim_icon"
+  },
+  "Size": 1.0,
+  "MaxHP": 108,
+  "Attack": 24,
+  "BlessPower": 40,
+  "Defense": 41,
+  "BlessRes": 30,
+  "Speed": 13,
+  "AssistMovesRef": [
+    "fireball"
+  ],
+  "AssistMoves": [
+    {
+      "MoveName": "fireball"
+    }
+  ],
+  "LearnableMovesRef": [
+    "Tackle",
+    "blessstream",
+    "PeaceMind",
+    "SolarPower",
+    "blesscharge",
+    "fireball",
+    "harden",
+    "surprise"
+  ],
+  "LearnableMoves": [
+    {
+      "MoveName": "Tackle"
+    },
+    {
+      "MoveName": "blessstream"
+    },
+    {
+      "MoveName": "PeaceMind"
+    },
+    {
+      "MoveName": "SolarPower"
+    },
+    {
+      "MoveName": "blesscharge"
+    },
+    {
+      "MoveName": "fireball"
+    },
+    {
+      "MoveName": "harden"
+    },
+    {
+      "MoveName": "surprise"
+    }
+  ],
+  "Presets": [
+    {
+      "PresetName": "01",
+      "UnnaPresetName": "proteus",
+      "UnnaPresetAbility": 0,
+      "UnnaPresetAssist": 0,
+      "UnnaPresetModifier": "regen10",
+      "UnnaPresetStats": [
+        4,
+        2,
+        0,
+        4,
+        0,
+        0
+      ],
+      "UnnaPresetMoves": [
+        "SolarPower",
+        "fireball",
+        "blessstream"
+      ]
+    }
+  ],
+  "ModName": "farlands",
+  "ModID": 3656797813,
+  "GetBST": 256,
+  "GetHP": 108,
+  "Getattack": 24,
+  "Getdefense": 41,
+  "GetBlessPower": 40,
+  "GetBlessRes": 30,
+  "Getspeed": 13,
+  "name": "Proteus",
+  "hideFlags": 0
+}

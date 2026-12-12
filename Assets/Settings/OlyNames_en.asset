@@ -50,6 +50,14 @@ MonoBehaviour:
     m_Localized: Hostile worm from outer space
     m_Metadata:
       m_Items: []
+  - m_Id: 87072905660194816
+    m_Localized: Proteus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87073009565687808
+    m_Localized: Strange creature from outer space
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

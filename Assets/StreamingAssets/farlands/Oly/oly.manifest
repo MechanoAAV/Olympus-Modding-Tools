@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.9f1
-CRC: 1102838386
+CRC: 2501244316
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: b5bea417adc7a1f973dab79431710ad8
+    Hash: 18b9eb03a3c7deda7781c160762cf61a
   TypeTreeHash:
     serializedVersion: 2
     Hash: fd74c78abbd96eb753b2593da414a9e4
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 5b7ed27dbe07ce32dea6d53eea70adf7
+    Hash: 233ca6617211212c85b3d4cfc7342938
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -51,6 +51,7 @@ SerializeReferenceClassIdentifiers:
 - AssemblyName: Unity.Cinemachine
   ClassName: Unity.Cinemachine.CinemachineTargetGroup/Target
 Assets:
-- Assets/Farlands/Oly/cienpeldanos.prefab
-- Assets/Farlands/Oly/jim.prefab
+- Assets/Farlands/Oly/proteus/proteus.prefab
+- Assets/Farlands/Oly/ciempeldanos/cienpeldanos.prefab
+- Assets/Farlands/Oly/jim/jim.prefab
 Dependencies: []
