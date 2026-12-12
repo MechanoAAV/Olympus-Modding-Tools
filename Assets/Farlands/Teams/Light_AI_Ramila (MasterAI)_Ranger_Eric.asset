@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bd05b287aca84c4b878b070304d490b, type: 3}
+  m_Name: Light_AI_Ramila (MasterAI)_Ranger_Eric
+  m_EditorClassIdentifier: Assembly-CSharp::TeamSO
+  ModName: farlands
+  ModID: 3656797813
+  Type: 0
+  Category: 0
+  Owner: {fileID: 11400000, guid: 0a765ab2cd85fe946a21587ac8bb4109, type: 2}
+  AI: {fileID: 11400000, guid: 90e744043eef83d4b8e5ddd242dbbf9b, type: 2}
+  AIRef: 
+  team:
+  - name: jim
+    modifier: silk
+    ability: 0
+    assist: 0
+    learntMoves:
+    - saw
+    - sharpen
+    - tackle
+    StatReinforcement:
+    - stat: 0
+      boost: 4
+    - stat: 7
+      boost: 2
+    - stat: 3
+      boost: 4
+  - name: cher
+    modifier: regen
+    ability: 0
+    assist: 0
+    learntMoves:
+    - hitrun
+    - disrupt
+    - saw
+    StatReinforcement:
+    - stat: 2
+      boost: 2
+    - stat: 0
+      boost: 2
+    - stat: 7
+      boost: 2
+    - stat: 3
+      boost: 4
+  - name: cienpeldano
+    modifier: vital10
+    ability: 0
+    assist: 0
+    learntMoves: []
+    StatReinforcement:
+    - stat: 7
+      boost: 2
+    - stat: 0
+      boost: 4
+    - stat: 3
+      boost: 4
+  - name: proteus
+    modifier: pinch_50as
+    ability: 0
+    assist: 0
+    learntMoves:
+    - fireball
+    - blessstream
+    - blesscharge
+    StatReinforcement:
+    - stat: 7
+      boost: 4
+    - stat: 2
+      boost: 4
+    - stat: 1
+      boost: 2

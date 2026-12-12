@@ -1,0 +1,89 @@
+{
+  "Type": 0,
+  "Category": 0,
+  "Owner": {
+    "RangerName": "Ranger_Eric"
+  },
+  "AI": {
+    "AIName": "AI_Ramila"
+  },
+  "AIRef": "",
+  "team": [
+    {
+      "UnnaSaveName": "jim",
+      "UnnaSaveModifier": "silk",
+      "UnnaSaveAbility": 0,
+      "UnnaSaveAssist": 0,
+      "UnnaSaveStats": [
+        2,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      "UnnaSaveMoves": [
+        "saw",
+        "sharpen",
+        "tackle"
+      ]
+    },
+    {
+      "UnnaSaveName": "cher",
+      "UnnaSaveModifier": "regen",
+      "UnnaSaveAbility": 0,
+      "UnnaSaveAssist": 0,
+      "UnnaSaveStats": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        4
+      ],
+      "UnnaSaveMoves": [
+        "hitrun",
+        "disrupt",
+        "saw"
+      ]
+    },
+    {
+      "UnnaSaveName": "cienpeldano",
+      "UnnaSaveModifier": "vital10",
+      "UnnaSaveAbility": 0,
+      "UnnaSaveAssist": 0,
+      "UnnaSaveStats": [
+        2,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      "UnnaSaveMoves": []
+    },
+    {
+      "UnnaSaveName": "proteus",
+      "UnnaSaveModifier": "pinch_50as",
+      "UnnaSaveAbility": 0,
+      "UnnaSaveAssist": 0,
+      "UnnaSaveStats": [
+        4,
+        0,
+        4,
+        2,
+        0,
+        0
+      ],
+      "UnnaSaveMoves": [
+        "fireball",
+        "blessstream",
+        "blesscharge"
+      ]
+    }
+  ],
+  "ModName": "farlands",
+  "ModID": 3656797813,
+  "name": "Light_AI_Ramila (MasterAI)_Ranger_Eric",
+  "hideFlags": 0
+}
